@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #1A2A44;
+  --color-accent: #006D77;
+  --color-background: #F8F4F0;
+  --color-text: #111827;
+  --color-success: #1E4D3A;
+  --color-warning: #9C6644;
+  --color-mismatch: #9F2A2A;
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'Geist Mono', monospace;
+  --radius: 10px;
+  --space-1: 16px;
+  --space-2: 24px;
+  --space-3: 32px;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}

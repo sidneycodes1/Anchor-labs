@@ -1,0 +1,16 @@
+{
+  "buildCommand": "cd apps/web && npm run build",
+  "outputDirectory": "apps/web/.next",
+  "framework": "nextjs",
+  "env": {
+    "NEXT_PUBLIC_PRIVY_APP_ID": "@privy-app-id",
+    "PRIVY_APP_SECRET": "@privy-app-secret",
+    "NEXT_PUBLIC_SUPABASE_URL": "@supabase-url",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "@supabase-anon-key",
+    "SUPABASE_SERVICE_ROLE_KEY": "@supabase-service-role-key",
+    "HF_API_KEY": "@hf-api-key",
+    "HF_BASE_URL": "https://hfapi.veraanchor.com",
+    "HF_ORG_UUID": "@hf-org-uuid",
+    "FASTAPI_SERVICE_URL": "@fastapi-service-url"
+  }
+}
